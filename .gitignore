@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Results — keep CSVs but ignore large intermediate files
+results/*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# MPI compiled binaries
+q1/*.o
+q1/q1a_chain
+q1/q1b_ring
+q1/q1c_bidirectional
+q2/*.o
+q2/q2a_scatter_reduce
+q2/q2b_bcast_gather
+q2/q2c_matrix_vector
